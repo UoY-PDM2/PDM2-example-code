@@ -1,0 +1,10 @@
+# This section should not be commented (permanently ignore)
+.DS_Store
+.vscode
+
+TEMPLATE
+update_p5.py
+OLD
+
+# To ignore previously committed files, run:
+# git rm -r --cached .
