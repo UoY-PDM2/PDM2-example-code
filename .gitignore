@@ -5,6 +5,11 @@
 TEMPLATE
 update_p5.py
 OLD
+scratch
 
 # To ignore previously committed files, run:
 # git rm -r --cached .
+
+Practical solutions/W1P1
+Practical solutions/W1P1/exercise3-classes
+Lectures/W1L2/customSort
